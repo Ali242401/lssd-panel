@@ -63,3 +63,13 @@ main.wrap{padding-top:34px;padding-bottom:80px}.page-head{display:flex;justify-c
 @media(max-width:960px){.hero .wrap,.two,.book{grid-template-columns:1fr}.hero-art{order:-1}.stat-grid{grid-template-columns:1fr 1fr}.side{position:static;max-height:none}.feat{grid-template-columns:1fr}}
 @media(max-width:860px){.burger{display:block}.links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;background:#0a0a10;padding:14px;border-bottom:1px solid var(--line)}.links.open{display:flex}.who{display:none}}
 @media(max-width:560px){section{padding:56px 0}.fields,.modal .grid{grid-template-columns:1fr}.timer{font-size:2.6rem}.stat b{font-size:1.5rem}.ex{flex-direction:column}.acts{flex-direction:row}}
+/* --- Departman özeti, duyuru listesi, yasal sayfalar, footer --- */
+.dept{display:grid;grid-template-columns:240px 1fr 1fr;gap:20px;align-items:start}
+.bigstat{text-align:center;padding:28px 20px}.bigstat b{font-size:3.4rem}.bigstat small{display:block;color:var(--muted);font-size:.8rem}
+.barcell{width:42%}.barcell i{display:block;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--gold2));min-width:4px}
+.news-list{max-height:420px;overflow:auto;padding-right:6px}.quick{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.legal{max-width:860px;margin:44px auto 60px;padding:clamp(22px,4vw,44px)}.legal h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:6px 0 4px}
+.legal h2{font-size:1.1rem;color:var(--gold2);margin:26px 0 8px}.legal p,.legal li{color:#cfcdc6;font-size:.95rem}.legal ul{margin:6px 0 6px 22px}.legal li{margin:5px 0}
+.legal-note{font-size:.78rem;margin-top:16px}
+.foot-row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.foot-links{display:flex;gap:18px}.foot-links a{color:var(--gold2)}.foot-links a:hover{text-decoration:underline}
+@media(max-width:960px){.dept{grid-template-columns:1fr}.foot-row{justify-content:center;text-align:center}}
