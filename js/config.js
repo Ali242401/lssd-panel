@@ -12,7 +12,7 @@ const SITE = {
   LOGO_FALLBACK: "img/fallback-logo.svg",
 
   // Başvuru butonlarının yönlendireceği Discord linki (tek yer)
-  DISCORD_APPLY_URL: "https://discord.gg/2BRqUXwZ",
+  DISCORD_APPLY_URL: "https://discord.gg/7WtJhjYP4",
 
   // Supabase > Project Settings > API
   SUPABASE_URL: "https://ckxjnoctgcpipwaafjot.supabase.co",
