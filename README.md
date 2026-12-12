@@ -16,3 +16,4 @@ Ayarlar tek yerde: `js/config.js` (Supabase URL/anahtar, Discord linki, e-posta 
 ## Supabase tarafı (bir kez)
 - Şema `supabase.sql` ile kurulmuş olmalı; Authentication → Providers → Email: sign-up ve "Confirm email" kapalı.
 - Personel: Authentication → Users → Add user → `kullanici@lssd.local` + şifre + Auto Confirm.
+
