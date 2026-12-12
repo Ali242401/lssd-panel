@@ -8,7 +8,7 @@ const SITE = {
   NAME: "Los Santos County Sheriff",
   SHORT: "LSSD",
   SLOGAN: "Service • Integrity • Respect",
-  LOGO: "https://static.wikia.nocookie.net/gtawiki/images/1/10/LSSD-GTAV-Logo.png/revision/latest?cb=20150829032550",
+  LOGO: "https://www.upload.ee/image/20042147/lass.png",
   LOGO_FALLBACK: "img/fallback-logo.svg",
 
   // Başvuru butonlarının yönlendireceği Discord linki (tek yer)
